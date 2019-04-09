@@ -1,4 +1,4 @@
-I. Dehazing to Object Detection (Human & Fire) (TODO)
+## I. Dehazing to Object Detection (Human & Fire) (TODO)
 
 ### i. Image Processing with OpenCV
 
